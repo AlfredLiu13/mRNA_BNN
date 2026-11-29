@@ -3,19 +3,19 @@
 <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 viewBox="0 0 500 400" style="enable-background:new 0 0 500 400;" xml:space="preserve">
 <style type="text/css">
-	.st0{clip-path:url(#SVGID_00000150092848766882906990000015708435401130100376_);fill:#FFFFFF;}
+	.st0{clip-path:url(#SVGID_00000080203904962445637880000013864985950762210725_);fill:#FFFFFF;}
 	.st1{fill:#FFFFFF;}
 	.st2{fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	
-		.st3{clip-path:url(#SVGID_00000172401644121744486360000018071915149380299690_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
+		.st3{clip-path:url(#SVGID_00000174595651866132604120000001583945899447882927_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	
-		.st4{clip-path:url(#SVGID_00000106839834201154003540000004147566859154396324_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
+		.st4{clip-path:url(#SVGID_00000057135781345598797450000012249677034223411122_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	
-		.st5{clip-path:url(#SVGID_00000068667870076231431360000004173100761772117640_);fill:none;stroke:#E34A33;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
+		.st5{clip-path:url(#SVGID_00000134940789899767805910000010019022704982116228_);fill:none;stroke:#005229;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	
-		.st6{clip-path:url(#SVGID_00000059996595883269671580000000037470886050374842_);fill:none;stroke:#FDBB84;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
+		.st6{clip-path:url(#SVGID_00000102538463688387704240000018191460193764523674_);fill:none;stroke:#00A551;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	
-		.st7{clip-path:url(#SVGID_00000008851959307082848820000002868061764430982307_);fill:none;stroke:#FEE8C8;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
+		.st7{clip-path:url(#SVGID_00000131360592901078352540000012968877437504545948_);fill:none;stroke:#A8E7C7;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	.st8{fill:none;stroke:#000000;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	.st9{fill:#444444;}
 	.st10{font-family:'Helvetica';}
@@ -23,76 +23,75 @@
 	.st12{font-family:'Helvetica-Oblique';}
 	.st13{font-size:13px;}
 	
-		.st14{clip-path:url(#SVGID_00000030452859950795442460000004251959757649712310_);fill:#FFFFFF;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
+		.st14{clip-path:url(#SVGID_00000065054222430342759910000001472986258358696605_);fill:#FFFFFF;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	
-		.st15{clip-path:url(#SVGID_00000151539721764892693400000009225927394316516747_);fill:none;stroke:#E34A33;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
-	.st16{clip-path:url(#SVGID_00000042724935588088298140000012700424271717345968_);}
+		.st15{clip-path:url(#SVGID_00000099630891483158821660000009737667991796901053_);fill:none;stroke:#005229;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
+	.st16{clip-path:url(#SVGID_00000155125036379099524810000003696397993105158074_);}
 	
-		.st17{clip-path:url(#SVGID_00000003104011460716262750000009659877785491926918_);fill:none;stroke:#FDBB84;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
-	.st18{clip-path:url(#SVGID_00000036226103217112840030000011126867547871979182_);}
+		.st17{clip-path:url(#SVGID_00000034051946051714035200000004251828560329886348_);fill:none;stroke:#00A551;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
+	.st18{clip-path:url(#SVGID_00000062166696894550260070000014755633336244310715_);}
 	
-		.st19{clip-path:url(#SVGID_00000170259075431595847980000014969001474003136165_);fill:none;stroke:#FEE8C8;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
-	.st20{clip-path:url(#SVGID_00000174586895672016832360000011991243377683894442_);}
+		.st19{clip-path:url(#SVGID_00000165927857170553679490000013090337983363667592_);fill:none;stroke:#A8E7C7;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;}
+	.st20{clip-path:url(#SVGID_00000168100310526233903750000004747047505609406383_);}
 	.st21{font-family:'Helvetica-Bold';}
 </style>
 <g>
 	<defs>
 		<path id="SVGID_1_" d="M0.5,0.5h500v400H0.5V0.5z M51.5,26.5h419v330h-419V26.5z"/>
 	</defs>
-	<clipPath id="SVGID_00000154402811151542654770000010423644885019658940_">
+	<clipPath id="SVGID_00000106868409127088427370000006338765903823328393_">
 		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
 	</clipPath>
-	<path style="clip-path:url(#SVGID_00000154402811151542654770000010423644885019658940_);fill:#FFFFFF;" d="M0.5,0.5h500v400H0.5
+	<path style="clip-path:url(#SVGID_00000106868409127088427370000006338765903823328393_);fill:#FFFFFF;" d="M0.5,0.5h500v400H0.5
 		V0.5z"/>
 </g>
 <path class="st1" d="M51.5,26.5h419v330h-419V26.5z"/>
 <path class="st2" d="M51.5,26.5h419v330h-419V26.5z"/>
 <g>
 	<defs>
-		<rect id="SVGID_00000105421288722441003080000000293509267143591303_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000008117745068035575520000003237022196138114432_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000033346122108419417040000015515185148492960395_">
-		<use xlink:href="#SVGID_00000105421288722441003080000000293509267143591303_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000115505384771642083320000001030196653904629127_">
+		<use xlink:href="#SVGID_00000008117745068035575520000003237022196138114432_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000033346122108419417040000015515185148492960395_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000115505384771642083320000001030196653904629127_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M135.5,356.5v-330 M219.5,356.5v-330 M302.5,356.5v-330 M386.5,356.5v-330"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000133506258147693906660000016480857473944245681_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000145038999913702490810000003023639024947399847_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000042709014653954014100000002297342714674853026_">
-		<use xlink:href="#SVGID_00000133506258147693906660000016480857473944245681_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000029036296444339598010000008158537792264399503_">
+		<use xlink:href="#SVGID_00000145038999913702490810000003023639024947399847_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000042709014653954014100000002297342714674853026_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000029036296444339598010000008158537792264399503_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M51.5,290.5h419 M51.5,224.5h419 M51.5,158.5h419 M51.5,92.5h419"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000044874498192495423310000000811965607168693665_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000061433103086304826130000004727167004798933688_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000121240606208464493820000013122140709349999502_">
-		<use xlink:href="#SVGID_00000044874498192495423310000000811965607168693665_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000154423000293665303830000003114320235921894535_">
+		<use xlink:href="#SVGID_00000061433103086304826130000004727167004798933688_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000121240606208464493820000013122140709349999502_);fill:none;stroke:#E34A33;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
-		M143.6,26.5l-1.8,6.7l-1.8,6.7l-1.8,6.7l-1.3,5l-0.5,1.8l-1.8,6.7l-1.8,6.7l-1.8,6.7l-1.7,6.7l-1,3.8l-0.8,2.9l-1.8,6.7l-1.8,6.7
-		l-1.8,6.7l-1.7,6.7l-0.7,2.7l-1.1,4l-1.8,6.7l-1.8,6.7l-1.8,6.7l-1.7,6.7l-0.4,1.6l-1.4,5.1l-1.8,6.7l-1.8,6.7l-1.8,6.7l-1.7,6.7
-		l-0.1,0.5l-1.7,6.2l-1.8,6.7l-1.8,6.7l-1.7,6.7l-1.6,6.1l-0.2,0.6l-1.8,6.7l-1.8,6.7l-1.8,6.7L87,242l-1.3,4.9l-0.5,1.8l-1.8,6.7
-		l-1.8,6.7l-1.8,6.7l-1.7,6.7l-1,3.8l-0.8,3l-1.8,6.7l-1.8,6.7l-1.8,6.7l-1.7,6.7l-0.7,2.6l-1.1,4.2l-1.8,6.7l-1.8,6.7l-1.7,6.7
-		l-1.7,6.7l-0.4,1.4l-1.4,5.3l-1.7,6.7"/>
+		<path style="clip-path:url(#SVGID_00000154423000293665303830000003114320235921894535_);fill:none;stroke:#005229;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		M93.1,26.5l-0.8,6.7L91.6,40l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.7,6.7l-0.6,5.8l-0.1,1l-0.8,6.7l-0.8,6.7
+		l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.7,6.7l-0.7,6.7l-0.1,1.2l-0.6,5.6l-0.8,6.7l-0.8,6.7l-0.8,6.7
+		l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.7,6.7l-0.7,6.7L69,242l-0.4,3.3l-0.4,3.4l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.8,6.7
+		l-0.8,6.7l-0.8,6.7l-0.7,6.7l-0.7,6.7l-0.7,6.7l-0.6,5.4l-0.1,1.3l-0.8,6.7l-0.8,6.7l-0.8,6.7l-0.7,6.7l-0.7,6.7"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000044149120505519703600000013610093095076910476_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000139977654460832902930000000667110717942460569_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000043427757714011506910000003900297332274106504_">
-		<use xlink:href="#SVGID_00000044149120505519703600000013610093095076910476_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000118398336681489981850000014256854559263311539_">
+		<use xlink:href="#SVGID_00000139977654460832902930000000667110717942460569_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000043427757714011506910000003900297332274106504_);fill:none;stroke:#FDBB84;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000118398336681489981850000014256854559263311539_);fill:none;stroke:#00A551;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M192.8,26.5l-2.8,6.7l-1.7,4.2l-1,2.5l-2.8,6.7l-2.8,6.7l-1.9,4.7l-0.9,2.1l-2.8,6.7l-2.8,6.7l-2.1,5.1l-0.7,1.6l-2.8,6.7l-2.8,6.7
 		l-2.3,5.5l-0.5,1.2l-2.8,6.7l-2.8,6.7l-2.4,6l-0.3,0.8l-2.8,6.7l-2.8,6.7l-2.6,6.4l-0.1,0.3l-2.9,6.7l-2.8,6.7l-2.7,6.7l-0.1,0.1
 		l-2.8,6.6l-2.8,6.7l-2.7,6.7l-0.2,0.5l-2.6,6.2l-2.8,6.7l-2.7,6.7l-0.4,1l-2.5,5.8l-2.8,6.7l-2.7,6.7l-0.6,1.4l-2.3,5.4l-2.8,6.7
@@ -101,18 +100,20 @@
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000052091391975598310630000016708311852261018791_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000111190535178068821760000007853672344137807546_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000072261070458743675080000002106221333174453394_">
-		<use xlink:href="#SVGID_00000052091391975598310630000016708311852261018791_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000168801363880254016490000017652905279962340739_">
+		<use xlink:href="#SVGID_00000111190535178068821760000007853672344137807546_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000072261070458743675080000002106221333174453394_);fill:none;stroke:#FEE8C8;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
-		M228.6,26.5l-3.5,6.7l-2.5,4.8l-1,1.9l-3.6,6.7l-3.5,6.7l-0.5,1l-3.1,5.8l-3.5,6.7l-2,3.8l-1.5,2.9l-3.6,6.7l-3.5,6.7l0,0l-3.6,6.7
-		l-3.5,6.7l-1.4,2.8l-2.1,3.9l-3.5,6.7l-2.9,5.7l-0.6,1.1l-3.6,6.7l-3.5,6.7l-0.9,1.8l-2.6,5l-3.5,6.7l-2.4,4.6l-1.1,2.1l-3.6,6.7
-		l-3.4,6.7l-0.4,0.8l-3.2,6l-3.5,6.7l-1.9,3.6l-1.7,3.1l-3.6,6.7l-3.3,6.5l-0.1,0.2l-3.6,6.7l-3.5,6.7l-1.3,2.6l-2.2,4.2l-3.6,6.7
-		l-2.8,5.4l-0.7,1.3l-3.6,6.7l-3.4,6.7l-0.8,1.5l-2.8,5.2l-3.5,6.7l-2.2,4.4l-1.3,2.4l-3.6,6.7l-3.4,6.7l-0.3,0.6l-3.4,6.2l-3.5,6.7
-		l-1.7,3.3l-1.9,3.5l-3.6,6.7l-3.1,6.3l-0.2,0.4l-3.8,6.7l-3.4,6.7l-1.1,2.1l-2.5,4.6l-3.5,6.7l-2.5,4.9l-0.9,1.8l-3.4,6.7"/>
+		<path style="clip-path:url(#SVGID_00000168801363880254016490000017652905279962340739_);fill:none;stroke:#A8E7C7;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		M352.6,26.5l-1.8,2l-4.3,4.7l-4.3,4.8l-1.7,1.9l-6,6.7l-0.8,0.9l-5.3,5.8l-3.2,3.6l-2.8,3.1l-5.7,6.5l-0.2,0.2l-6.2,6.7l-2.2,2.5
+		l-3.9,4.3l-4.7,5.3l-1.3,1.5l-6.1,6.7l-1.2,1.3l-5,5.4l-3.6,4l-2.4,2.7l-5.9,6.7l-0.2,0.2l-6,6.5l-2.5,2.9l-3.5,3.9l-5,5.7l-0.9,1
+		l-6.1,6.7l-1.5,1.7l-4.6,5l-3.9,4.5l-2.1,2.3l-6,6.7l-0.5,0.6l-5.7,6.1l-2.9,3.3l-3.2,3.5l-5.4,6.2l-0.5,0.6l-6.2,6.7l-1.9,2.1
+		l-4.3,4.6l-4.3,4.9l-1.7,1.8l-6,6.7l-0.9,1l-5.3,5.8l-3.2,3.6l-2.8,3.1l-5.7,6.6l-0.1,0.1l-6.3,6.7l-2.2,2.4l-3.9,4.3l-4.6,5.3
+		l-1.3,1.4l-6.1,6.7l-1.2,1.3l-5,5.4l-3.5,4l-2.5,2.7l-5.8,6.7l-0.3,0.3l-6.1,6.5l-2.4,2.8l-3.7,4l-4.9,5.7l-0.9,1l-6.2,6.7
+		l-1.4,1.6l-4.8,5.1l-3.7,4.3l-2.2,2.4l-5.8,6.7l-0.5,0.6l-5.9,6.2l-2.6,2.9l-3.5,3.8l-5.1,6.1l-0.5,0.6l-6.2,6.7l-1.8,1.8l-3.9,4.9
+		"/>
 </g>
 <path class="st8" d="M51.5,356.5h419"/>
 <path class="st8" d="M51.5,362.5v-8 M135.5,362.5v-8 M219.5,362.5v-8 M302.5,362.5v-8 M386.5,362.5v-8 M470.5,362.5v-8"/>
@@ -126,7 +127,7 @@
 <text transform="matrix(1 0 0 1 295.2583 375.3901)" class="st9 st10 st11">0.6</text>
 <text transform="matrix(1 0 0 1 379.0583 375.3901)" class="st9 st10 st11">0.8</text>
 <text transform="matrix(1 0 0 1 467.4417 375.3901)" class="st9 st10 st11">1</text>
-<text transform="matrix(1 0 0 1 216.9167 394.3901)" class="st9 st12 st13">X1 (Input RNA)</text>
+<text transform="matrix(1 0 0 1 232.4417 394.3901)" class="st9 st12 st13">X1 (Input)</text>
 <path class="st8" d="M51.5,356.5v-330"/>
 <path class="st8" d="M45.5,356.5h8 M45.5,290.5h8 M45.5,224.5h8 M45.5,158.5h8 M45.5,92.5h8 M45.5,26.5h8"/>
 <path class="st8" d="M47.5,356.5h4 M47.5,343.5h4 M47.5,330.5h4 M47.5,316.5h4 M47.5,303.5h4 M47.5,290.5h4 M47.5,277.5h4
@@ -139,106 +140,106 @@
 <text transform="matrix(1 0 0 1 25.2167 162.4451)" class="st9 st10 st11">0.6</text>
 <text transform="matrix(1 0 0 1 25.2167 96.4451)" class="st9 st10 st11">0.8</text>
 <text transform="matrix(1 0 0 1 34.3833 30.4451)" class="st9 st10 st11">1</text>
-<text transform="matrix(6.123234e-17 -1 1 6.123234e-17 14.2167 259.4336)" class="st9 st12 st13">X2 (Sequestering RNA)</text>
+<text transform="matrix(6.123234e-17 -1 1 6.123234e-17 14.2167 241.0166)" class="st9 st12 st13">X2 (Sequesterer)</text>
 <g>
 	<defs>
-		<rect id="SVGID_00000060028328977801923540000002492426779491496578_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000042699365113381971030000018385386415692960386_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000035517227114316361780000007457026711308921752_">
-		<use xlink:href="#SVGID_00000060028328977801923540000002492426779491496578_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000123426714950739548420000008568507555812936876_">
+		<use xlink:href="#SVGID_00000042699365113381971030000018385386415692960386_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000035517227114316361780000007457026711308921752_);fill:#FFFFFF;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000123426714950739548420000008568507555812936876_);fill:#FFFFFF;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M334.5,260.5h126v86h-126V260.5z"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000004517615620050880190000011036434859508371389_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000095335386114514419870000003191507400283987632_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000060728527110331892580000011852186394035397794_">
-		<use xlink:href="#SVGID_00000004517615620050880190000011036434859508371389_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000157998751966296793800000012100795319253934226_">
+		<use xlink:href="#SVGID_00000095335386114514419870000003191507400283987632_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000060728527110331892580000011852186394035397794_);fill:none;stroke:#E34A33;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000157998751966296793800000012100795319253934226_);fill:none;stroke:#005229;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M344.5,280.5h20"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000103232284385562552700000013673881920919217547_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000162345234550962144450000015765223857170055355_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000057123276930145691450000018319598380000531869_">
-		<use xlink:href="#SVGID_00000103232284385562552700000013673881920919217547_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000088108369804931162970000017516053816304215483_">
+		<use xlink:href="#SVGID_00000162345234550962144450000015765223857170055355_"  style="overflow:visible;"/>
 	</clipPath>
-	<g style="clip-path:url(#SVGID_00000057123276930145691450000018319598380000531869_);">
+	<g style="clip-path:url(#SVGID_00000088108369804931162970000017516053816304215483_);">
 		<text transform="matrix(1 0 0 1 369.5 284.5)" class="st9 st10 st13">K_Q = 0.0075</text>
 	</g>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000090981438638694206810000005660151081121674938_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000131354158776115993850000006714106902429385907_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000016067925103068451520000008342584638977874108_">
-		<use xlink:href="#SVGID_00000090981438638694206810000005660151081121674938_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000116212048364667070300000008301249814566790301_">
+		<use xlink:href="#SVGID_00000131354158776115993850000006714106902429385907_"  style="overflow:visible;"/>
 	</clipPath>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000080179253766761039010000002244144271580824253_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000047750249765233122960000001039938358373191320_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000173860120062176508560000002330087562939114942_">
-		<use xlink:href="#SVGID_00000080179253766761039010000002244144271580824253_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000114042028479767744910000015244973707055775139_">
+		<use xlink:href="#SVGID_00000047750249765233122960000001039938358373191320_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000173860120062176508560000002330087562939114942_);fill:none;stroke:#FDBB84;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000114042028479767744910000015244973707055775139_);fill:none;stroke:#00A551;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M344.5,303.5h20"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000171719408443230141760000013311007146488077455_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000023275589169813400600000009907057666983847324_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000139254383537352670540000005506285159514458037_">
-		<use xlink:href="#SVGID_00000171719408443230141760000013311007146488077455_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000049939248613145166650000010759666766139514289_">
+		<use xlink:href="#SVGID_00000023275589169813400600000009907057666983847324_"  style="overflow:visible;"/>
 	</clipPath>
-	<g style="clip-path:url(#SVGID_00000139254383537352670540000005506285159514458037_);">
+	<g style="clip-path:url(#SVGID_00000049939248613145166650000010759666766139514289_);">
 		<text transform="matrix(1 0 0 1 369.5 307.5)" class="st9 st10 st13">K_Q = 0.0015</text>
 	</g>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000070118068298391161410000007636431143352233660_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000171717433093000924650000018248596521875709835_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000072258159038582611480000013579743802684937344_">
-		<use xlink:href="#SVGID_00000070118068298391161410000007636431143352233660_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000009557910621648723730000009604974999714991804_">
+		<use xlink:href="#SVGID_00000171717433093000924650000018248596521875709835_"  style="overflow:visible;"/>
 	</clipPath>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000084519066824423760520000016210439747266497457_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000026857935796313384740000009672310461785176470_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000177485955260219002660000003332113360444243368_">
-		<use xlink:href="#SVGID_00000084519066824423760520000016210439747266497457_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000147900539492910970140000017169985584419168128_">
+		<use xlink:href="#SVGID_00000026857935796313384740000009672310461785176470_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000177485955260219002660000003332113360444243368_);fill:none;stroke:#FEE8C8;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000147900539492910970140000017169985584419168128_);fill:none;stroke:#A8E7C7;stroke-width:3;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M344.5,326.5h20"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000024716208831871751780000014251658187745230516_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000085237405580268237190000010136767988353685122_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000142166153756274374410000013831798887713213845_">
-		<use xlink:href="#SVGID_00000024716208831871751780000014251658187745230516_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000034059985278277733070000011919370504903926169_">
+		<use xlink:href="#SVGID_00000085237405580268237190000010136767988353685122_"  style="overflow:visible;"/>
 	</clipPath>
-	<g style="clip-path:url(#SVGID_00000142166153756274374410000013831798887713213845_);">
+	<g style="clip-path:url(#SVGID_00000034059985278277733070000011919370504903926169_);">
 		<text transform="matrix(1 0 0 1 369.5 330.5)" class="st9 st10 st13">K_Q = 0.0003</text>
 	</g>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000030468159365651291160000013115056580007145122_" x="51.5" y="26.5" width="419" height="330"/>
+		<rect id="SVGID_00000160168250375046557600000008014641347034820521_" x="51.5" y="26.5" width="419" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000147212186442584636710000015896425515637163189_">
-		<use xlink:href="#SVGID_00000030468159365651291160000013115056580007145122_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000111890499075268856460000009586771519988735679_">
+		<use xlink:href="#SVGID_00000160168250375046557600000008014641347034820521_"  style="overflow:visible;"/>
 	</clipPath>
 </g>
 <text transform="matrix(1 0 0 1 51.5 18.5)" class="st9 st21 st13">Decision Boundary Across Rate Variants (Y = 0.01)</text>

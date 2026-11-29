@@ -3,14 +3,14 @@
 <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 viewBox="0 0 450 400" style="enable-background:new 0 0 450 400;" xml:space="preserve">
 <style type="text/css">
-	.st0{clip-path:url(#SVGID_00000116200510425924004330000012293511362619984010_);fill:#FFFFFF;}
+	.st0{clip-path:url(#SVGID_00000174596519871925447940000006591408489261207186_);fill:#FFFFFF;}
 	.st1{fill:#FFFFFF;}
 	.st2{fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	
-		.st3{clip-path:url(#SVGID_00000067233022051820077760000004540000777403489703_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
+		.st3{clip-path:url(#SVGID_00000061431077202776706560000015741779300907854232_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	
-		.st4{clip-path:url(#SVGID_00000030453234384304948480000010173036917162617535_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
-	.st5{clip-path:url(#SVGID_00000150788539429042916670000007103755731718590909_);}
+		.st4{clip-path:url(#SVGID_00000034796213780379970190000016373376033797413257_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;}
+	.st5{clip-path:url(#SVGID_00000083768827181143947710000017180618116302622353_);}
 	.st6{fill:none;stroke:#000000;stroke-linejoin:bevel;stroke-miterlimit:10;}
 	.st7{fill:#444444;}
 	.st8{font-family:'Helvetica';}
@@ -24,46 +24,46 @@
 	<defs>
 		<path id="SVGID_1_" d="M0.5,0.5h450v400H0.5V0.5z M51.5,26.5h316v330h-316V26.5z"/>
 	</defs>
-	<clipPath id="SVGID_00000116210274535475443710000017863180335301543096_">
+	<clipPath id="SVGID_00000080902584709809326180000011029483048526769036_">
 		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
 	</clipPath>
-	<path style="clip-path:url(#SVGID_00000116210274535475443710000017863180335301543096_);fill:#FFFFFF;" d="M0.5,0.5h450v400H0.5
+	<path style="clip-path:url(#SVGID_00000080902584709809326180000011029483048526769036_);fill:#FFFFFF;" d="M0.5,0.5h450v400H0.5
 		V0.5z"/>
 </g>
 <path class="st1" d="M51.5,26.5h316v330h-316V26.5z"/>
 <path class="st2" d="M51.5,26.5h316v330h-316V26.5z"/>
 <g>
 	<defs>
-		<rect id="SVGID_00000078748904927134313460000000442830059930863786_" x="51.5" y="26.5" width="316" height="330"/>
+		<rect id="SVGID_00000114760336773573163450000002264674567598117542_" x="51.5" y="26.5" width="316" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000145738472825578138620000008244281650217950343_">
-		<use xlink:href="#SVGID_00000078748904927134313460000000442830059930863786_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000036942452463482526770000001581067818378977936_">
+		<use xlink:href="#SVGID_00000114760336773573163450000002264674567598117542_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000145738472825578138620000008244281650217950343_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000036942452463482526770000001581067818378977936_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M114.5,356.5v-330 M177.5,356.5v-330 M241.5,356.5v-330 M304.5,356.5v-330"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000062897016891898423900000016709073333322225798_" x="51.5" y="26.5" width="316" height="330"/>
+		<rect id="SVGID_00000050621757082519351920000016884801581820320907_" x="51.5" y="26.5" width="316" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000069380311963806289150000014056025959631783859_">
-		<use xlink:href="#SVGID_00000062897016891898423900000016709073333322225798_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000154386679514790119360000003542621598313276037_">
+		<use xlink:href="#SVGID_00000050621757082519351920000016884801581820320907_"  style="overflow:visible;"/>
 	</clipPath>
 	
-		<path style="clip-path:url(#SVGID_00000069380311963806289150000014056025959631783859_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
+		<path style="clip-path:url(#SVGID_00000154386679514790119360000003542621598313276037_);fill:none;stroke:#E5E5E5;stroke-linejoin:bevel;stroke-miterlimit:10;" d="
 		M51.5,290.5h316 M51.5,224.5h316 M51.5,158.5h316 M51.5,92.5h316"/>
 </g>
 <g>
 	<defs>
-		<rect id="SVGID_00000088844849866015177060000005952217021822856074_" x="51.5" y="26.5" width="316" height="330"/>
+		<rect id="SVGID_00000100385104288497974120000000714774212486049936_" x="51.5" y="26.5" width="316" height="330"/>
 	</defs>
-	<clipPath id="SVGID_00000164482992471659452660000017801106762290528665_">
-		<use xlink:href="#SVGID_00000088844849866015177060000005952217021822856074_"  style="overflow:visible;"/>
+	<clipPath id="SVGID_00000075866450291327644980000006332331036995807113_">
+		<use xlink:href="#SVGID_00000100385104288497974120000000714774212486049936_"  style="overflow:visible;"/>
 	</clipPath>
-	<g style="clip-path:url(#SVGID_00000164482992471659452660000017801106762290528665_);">
+	<g style="clip-path:url(#SVGID_00000075866450291327644980000006332331036995807113_);">
 		
-			<image style="overflow:visible;opacity:0.8;enable-background:new    ;" width="322" height="330" xlink:href="3D4950F5111027A9.png"  transform="matrix(1.001 0 0 -1 51.5 356.5)">
+			<image style="overflow:visible;opacity:0.8;enable-background:new    ;" width="322" height="330" xlink:href="3D4950F5111027AA.png"  transform="matrix(1.001 0 0 -1 51.5 356.5)">
 		</image>
 	</g>
 </g>
@@ -93,8 +93,7 @@
 <text transform="matrix(1 0 0 1 25.2167 96.4451)" class="st7 st8 st9">0.8</text>
 <text transform="matrix(1 0 0 1 34.3833 30.4451)" class="st7 st8 st9">1</text>
 <text transform="matrix(6.123234e-17 -1 1 6.123234e-17 14.2167 249.6914)" class="st7 st10 st11">X2 (Input plasmid 2)</text>
-<path class="st1" d="M367.5,26.5h53v330h-53V26.5z"/>
-<image style="overflow:visible;enable-background:new    ;" width="10" height="310" xlink:href="3D4950F5111027AB.png"  transform="matrix(1 0 0 1 377.5 36.5)">
+<image style="overflow:visible;enable-background:new    ;" width="10" height="310" xlink:href="3D4950F5111027AD.png"  transform="matrix(1 0 0 1 377.5 36.5)">
 </image>
 <path class="st12" d="M387.5,346.5h-5 M387.5,284.5h-5 M387.5,222.5h-5 M387.5,160.5h-5 M387.5,98.5h-5 M387.5,36.5h-5"/>
 <text transform="matrix(1 0 0 1 392.5 350.4451)" class="st7 st8 st9">0</text>

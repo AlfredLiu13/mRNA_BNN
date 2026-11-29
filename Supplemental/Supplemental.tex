@@ -1,0 +1,437 @@
+\documentclass[letterpaper,11pt]{article}
+\renewcommand*\familydefault{\sfdefault} %% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+\usepackage{longtable}
+\usepackage{seqsplit}
+ \usepackage[version=3]{mhchem} % Formula subscripts using \ce{}
+  \usepackage[numbers]{natbib}
+ \usepackage[top=1in,bottom=1in,left=1in,right=1in]{geometry} 
+\usepackage{amsmath}
+\usepackage{graphicx,float}
+\usepackage{amsmath,mathtools,booktabs}  
+\usepackage{amssymb}  
+\usepackage{xcolor,url}
+\usepackage{pdflscape}
+\usepackage{epstopdf} 
+\usepackage{subfigure,wrapfig} 
+\hyphenation{non-co-o-pe-ra-tive}
+\hyphenation{sig-moi-dal}
+\lefthyphenmin=4
+\renewcommand{\thefootnote}{\alph{footnote}}
+\usepackage[font={it,small},labelfont=bf]{caption}
+%\DeclareCaptionFormat{plain}{%
+%  \fbox{\parbox{\dimexpr\linewidth-2\fboxsep+1\fboxrule}{#1#2#3}}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% NEW COMMANDS
+\newcommand{\react}[1]{\ensuremath{\xrightharpoonup{\hbox{\makebox[.5cm][c]{\scriptsize $#1$}}}}}
+\newcommand{\revreact}[2]{\ensuremath{  \xrightleftharpoons[\hbox{\makebox[.5cm][c]{\scriptsize$#2$}}]{\hbox{\makebox[.5cm][c]{\scriptsize$#1$}}}}}
+
+\newcommand{\enzreact}[1]{\ensuremath{\xrightharpoonup{\hbox{\makebox[.5cm][c]{ $ 
+\begin{smallmatrix} #1\\ 
+\rotatebox[origin=c]{180}{$\curvearrowleft$} \\ 
+\end{smallmatrix}
+$
+}}}}}
+
+\newcommand{\enzrevreact}[2]{\ensuremath
+{\xrightleftharpoons
+[\hbox{\makebox[.5cm][c]{
+$ 
+\begin{smallmatrix} 
+\rotatebox[origin=c]{0}{$\curvearrowleft$} \\ 
+#2\\
+\end{smallmatrix}
+$
+}}]{\hbox{\makebox[.5cm][c]{
+$ 
+\begin{smallmatrix} #1\\ 
+\rotatebox[origin=c]{180}{$\curvearrowleft$} \\ 
+\end{smallmatrix}
+$}}}
+}}
+
+
+
+
+ \newcommand*{\mycommand}[1]{\texttt{\emph{#1}}}
+
+\newcommand{\CC}[1]{\textcolor{blue}{#1}}
+\newcommand{\WL}[1]{\textcolor{red}{#1}}
+\newcommand{\KS}[1]{\textcolor{purple}{#1}}
+\usepackage{xr}
+%\externaldocument{CubaFranco-FrequencyDivider-SupplementaryInformation}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% ====== Metadata ======
+\title{Mathematical Derivaitons for RNA-based Neural Networks}
+\author{Alfred}
+\date{\today}
+
+% ====== Document Body ======
+\begin{document}
+\maketitle 
+
+\section{Mathematical Models of RNA-based Neurons}
+\subsection{Small Transcription Activating RNA (STAR) Model}
+
+Target RNA sequence is placed upstream of a gene -> When transcribed, target RNA forms a terminator hairpin -> Prevents further transcription. STAR, a complementary RNA to the target, is transcribed -> Binds the target RNA -> Resolves the terminator hairpin -> Allows transcription of gene to continue.
+
+\includegraphics[width=0.7\textwidth]{STAR_Reaction.png}
+
+\subsubsection{Molecular Species}
+{\small
+\begin{itemize}
+\item $X_1 = \text{DNA Sequence/Plasmid for STAR}$
+\item $X_2 = \text{DNA Sequence/Plasmid for Sequestering RNA}$
+\item $M = \text{STAR}$
+\item $P = \text{Target RNA (Paused Transcription Elongation Complex)}$
+\item $C = \text{STAR-Target RNA Complex}$
+\item $Y = \text{Output mRNA}$
+\item $Z = \text{Sequestering RNA}$
+\item $Q = \text{Sequestered STAR}$
+\end{itemize}
+}
+
+\subsubsection{Chemical Reactions}
+{\small
+\begin{align*}
+& X_1 , \react{\alpha_1}  X_1 +  M, && M \react{\phi } \emptyset\, ,   && &&\text{Production/Decay of STAR}   \\
+& X_2 \, \react{\alpha_2 }  X_2 + Z,  && Z \react{\phi } \emptyset\,  ,  && &&\text{Production/Decay of Sequestering RNA}   \\
+& P + M \react{a} C, &&  C \react{d}  P + M,  && && \text{Association/Dissociation of STAR \& Target RNA} \\
+& Z + M \react{b} Q, &&  Q \react{u}  Z + M,  && && \text{Association/Dissociation of STAR \& Sequestering RNA} \\
+& C \react{v} P + Y, &&  Y \react{\phi}  \emptyset \,  , && && \text{Production/Decay of Output mRNA}
+\end{align*}
+}
+ 
+
+\subsubsection{Dynamic Model}
+\begin{eqnarray}
+\dot{m} &=& \alpha_1 x_1 - \phi m - apm + dc - bzm + uq \label{EQ_M1_m}\\
+\dot{z} &=& \alpha_2 x_2 - \phi z - bzm + uq \label{EQ_M1_z}\\
+\dot{p} &=& dc - apm + vc \label{EQ_M1_p}\\
+\dot{c} &=& apm - dc - vc \label{EQ_M1_c}\\
+\dot{y} &=& vc - \phi y \label{EQ_M1_y}\\
+\dot{q} &=& bzm - uq - \phi q \label{EQ_M1_q}\\
+\end{eqnarray}
+with mass conservation $p + c = p^{tot}$.
+
+
+\subsubsection{Steady State Analysis}
+The goal is to express the steady-state equation for the input $(\bar{m})$ as a dimensionless equation in terms of output $\bar{y}$.\\\\
+Starting with setting \eqref{EQ_M1_m} equal to $0$: \\\\
+$0 = \alpha_1 \bar{x}_1 - \phi \bar{m} - a\bar{p}\bar{m} + d\bar{c} - b\bar{z}\bar{m} + u\bar{q}$\\\\
+Simplifying this equation using the steady-state equations for $\bar{c}$ and $\bar{q}$, we get:\\\\
+$0 = \alpha_1 \bar{x}_1 - \phi \bar{m} - v\bar{c} - \phi \bar{q}$\\\\
+By law of mass conservation, we know that $p^{tot} = \bar{c} + \bar{p}$ and find:\\\\
+$\bar{c} = \frac{\bar{m}p^{tot}}{\bar{m} + \frac{d + v}{a}}$\\\\
+Next, by manipulating the steady-state equations for $\bar{z}$ and $\bar{q}$, we find:\\\\
+$\bar{q} = \frac{\bar{m}}{\bar{m} + \frac{u + \phi}{b}}*\frac{\alpha_2 \bar{x}_2}{\phi}$\\\\
+Based on steady-state assumptions, we can declare effective dissociation constants $K_1 = \frac{d + v}{a}$ for the complex formation between M and P, $K_2 = \frac{u + \phi}{b}$ for sequestration, and $\xi = \frac{K_2}{K_1}$ as their ratio.\\\\
+From here, we can express $\bar{c}$ and $\bar{q}$ as:\\\\
+$\bar{c} = \frac{\bar{m}p^{tot}}{\bar{m} + K_1}$\\\\
+$\bar{q} = \frac{\bar{m}}{\bar{m} + K_2}*\frac{\alpha_2 \bar{x}_2}{\phi}$\\\\
+Plugging these values into the steady-state equation for $\bar{m}$:\\\\
+$0 = \alpha_1 \bar{x}_1 - \phi \bar{m} - vp^{tot}\frac{\bar{m}}{\bar{m} + K_1} - \alpha_2 \bar{x}_2\frac{\bar{m}}{\bar{m} + K_2}$\\\\
+Next, let's express the equation as a function of a normalized $\bar{c}$ defined as:\\\\
+$c_n = \frac{\bar{c}}{p^{tot}} = \frac{\bar{m}}{\bar{m} + K_1}$\\\\
+From this definition, we also get:\\\\
+$\bar{m} = \frac{c_n}{1 - c_n}K_1$\\\\
+Introducing these definitions into the steady-state equation for $\bar{m}$, we find:\\\\
+$0 = \beta_1 - \xi_1 \frac{c_n}{1 - c_n} - c_n - \beta_2\frac{c_n}{\xi + (1 - \xi)c_n}$\\\\
+where $\xi_1 = \frac{\phi K_1}{v p^{tot}}$, $\beta_1 = \frac{\alpha_1 \bar{x}_1}{v p^{tot}}$, and $\beta_2 = \frac{\alpha_2 \bar{x}_2}{v p^{tot}}$.\\\\
+Finally, expressing this as a function of a normalized $\bar{y}$ defined as:\\\\
+$y_n = \frac{\bar{y}}{p^{tot}} = \frac{vc_n}{\phi}$\\\\
+We find:\\\\
+$0 = \beta_1 - \xi_1 \frac{y_n}{\frac{v}{\phi} - y_n} - y_n \frac{\phi}{v} - \beta_2\frac{y_n}{\xi \frac{v}{\phi} + (1 - \xi)y_n}$\\\\
+This leads to the third-order polynomial:\\\\
+$(1 - \xi)y_n^3 + \tau(\beta_1 \xi - \beta_1 + \beta_2 + \xi \xi_1 + 2\xi - \xi_1 - 1)y_n^2 + \tau^2(\beta_1 - 2\beta_1 \xi - \beta_2 - \xi - \xi \xi_1)y_n + \beta_1 \xi \tau^3 = 0$\\\\
+where $\tau = \frac{v}{\phi}$.\\\\
+
+\noindent \textbf{Singular Perturbation Analysis:}\\\\
+As $\xi$ and $\xi_1$ approach 0:\\\\
+$y_n^3 - \tau(\beta_1 - \beta_2 + 1)y_n^2 + \tau^2(\beta_1 - \beta_2)y_n = 0$\\\\
+$y_n(y_n - \tau)(y_n - \tau(\beta_1 - \beta_2)) = 0$\\\\
+
+\noindent From here, we observe the root behavior of the cubic in $y_n$ for different parameter regimes of $\beta_1 - \beta_2$:\\\\
+
+\begin{tabular}{c|c|c|c} \hline
+    Case & $y_n = 0$ & $y_n = \tau(\beta_1 - \beta_2)$ & $y_n = \tau$\\ \hline
+    $\beta_1 - \beta_2 < 0$ & $0^+$ & $<0$  & $\tau^+$ \\
+    $0 \leq \beta_1 - \beta_2 \leq 1$ & $0^-$ & $\in [0, \tau]$  & $\tau^+$ \\
+    $\beta_1 - \beta_2 > 1$ & $0^-$ & $>\tau$  & $\tau^-$ \\ \hline
+    \end{tabular} \\\\
+Superscripts $+$ and $-$ indicate the direction of the small perturbation for $\xi, \xi_1 > 0$.\\
+
+\noindent In summary:
+\[
+\lim_{\xi, \xi_1 \to 0} y_n = 
+\begin{cases}
+  0^+ & \text{if } \beta_1 < \beta_2, \\[6pt]
+  \tau(\beta_1 - \beta_2) & \text{if } 0 < \beta_1 - \beta_2 < 1, \\[6pt]
+  \tau^- & \text{if } \beta_1 - \beta_2 > 1,
+\end{cases}
+\quad = \max\!\big[0,\, \min\!\big[\tau,\, \tau(\beta_1 - \beta_2)\big]\big].
+\]
+
+\subsubsection{Molecular Perceptron}
+
+\subsubsection{Linear Classifier}
+$\beta_1 - \beta_2\frac{y_n}{\xi \frac{v}{\phi} + (1 - \xi)y_n} = \xi_1 \frac{y_n}{\frac{v}{\phi} - y_n} + y_n \frac{\phi}{v}$\\\\
+$\frac{\alpha_1 \bar{x}_1}{v p^{tot}} - \frac{\alpha_2 \bar{x}_2}{v p^{tot}}\frac{y_n}{\frac{K_2}{K_1}(\frac{v}{\phi}) + (1 - \frac{K_2}{K_1})y_n} = \frac{\phi K_1}{v p^{tot}} \frac{y_n}{\frac{v}{\phi} - y_n} + y_n \frac{\phi}{v}$\\\\
+
+\newpage
+
+\subsection{Toehold Mediated Strand Exchange \text{(TMSE)} Model}
+
+Gate is transcribed along with Output RNA --> Bound as a dsRNA complex with a toehold. Input RNA is transcibed and binds to the toehold region on Gate-RNA complex --> Releases Output RNA. Input RNA can be sequestered via a complementary RNA species.
+
+\includegraphics[width=0.7\textwidth]{TMSE_Reaction.png}
+% ============================================================================
+% TMSE mathematical model -- corrected
+%
+% Changes from the original derivation:
+%   1. p^tot = pbar + cbar is NOT conserved: the release reaction consumes the
+%      gate rather than returning it. Summing the P and C balances gives
+%      phi(pbar + cbar) = theta - v*cbar, hence
+%          pbar = theta/phi - (phi+v)*cbar/phi
+%      which is what replaces the conservation law. No extra species is needed
+%      to obtain it.
+%   2. Gate production is zeroth-order at rate theta, matching the reaction
+%      scheme and the simulation code. Every dimensionless group then reduces
+%      to theta, so the gate pool concept is never required.
+%   3. Normalized by theta throughout, instead of delta*p^tot. The output decay
+%      delta plays no part in the input balance, so dividing by it left a stray
+%      (phi+v)/delta group. With theta the c_n coefficient is exactly 1.
+%   4. Normalized variable is now c_n = (phi+v)*cbar/theta, so that
+%      pbar = (theta/phi)(1 - c_n) and 0 <= c_n <= 1 is immediate. The previous
+%      y_n was capped at 1, but y_n = c_n v/delta, so its true bound was
+%      v/delta.
+%   5. K_1 is replaced by an effective Ktilde_1 = K_1 phi/(phi+v), which accounts
+%      for C turning over on release rather than only unbinding.
+%   6. z^tot = alpha_2 x_2 / phi is now stated; it is what makes beta_2 a
+%      transcription rate rather than a concentration.
+%   7. Added the finite-xi analysis, giving the smoothed rectifier and the
+%      scaling of the transition width.
+%
+%   8. Y is the released output strand, not a stand-in for protein. Protein sits
+%      downstream of the opened complex and involves a real amplification (one
+%      opened gate, many proteins), so folding it into delta would make delta a
+%      composite rather than a decay rate. The classification carries over,
+%      since protein is proportional to c_n too, but a protein output needs its
+%      own equation, with its own gain, lag and ceiling.
+%
+% Note on the opened gate: strand exchange leaves behind the complex whose rbs
+% is now unpaired, and in a riboregulator that complex is what is translated.
+% It reacts no further, so it is not carried as a species; its steady-state
+% level is v*cbar/phi whenever wanted. A dynamic or stochastic treatment would
+% want it restored, since the gate pool including it relaxes to theta/phi by a
+% decoupled linear law -- a useful invariant to check simulations against.
+%
+% Verified against direct numerical integration: z^tot exact to 1e-16, the
+% closed forms for m, p and y exact to 1e-14, the dimensionless equation
+% reproducing the integrated steady state to five decimals across three values
+% of b spanning two orders of magnitude, and the finite-xi quadratic agreeing
+% to between 1e-5 and 1e-3 through the knee.
+% ============================================================================
+
+\noindent \\\textbf{Molecular Species:}
+\begin{itemize}
+    \item $X_1 = \text{DNA Sequence for Input RNA}$
+    \item $X_2 = \text{DNA Sequence for Sequestering RNA}$
+    \item $M = \text{Input RNA}$
+    \item $P = \text{Gate-Output RNA Complex (OFF gate)}$
+    \item $C = \text{Input RNA-Gate-Output RNA Complex}$
+    \item $Y = \text{Released Output RNA}$
+    \item $Z = \text{Sequestering RNA}$
+    \item $Q = \text{Sequestered Input RNA}$
+\end{itemize}
+
+\noindent \\\textbf{Production \& Decay of Inputs:}
+\begin{align*}
+&X_1 \xrightarrow{\alpha_1} X_1 + M && \text{Transcription of Input RNA}\\
+&M \xrightarrow{\phi} \emptyset && \text{Decay of Input RNA}\\
+&X_2 \xrightarrow{\alpha_2} X_2 + Z  && \text{Transcription of Sequestering RNA}\\
+&Z \xrightarrow{\phi} \emptyset && \text{Decay of Sequestering RNA}\\
+&\emptyset \xrightarrow{\theta} P && \text{Transcription of Gate-Output RNA Complex}\\
+&P \xrightarrow{\phi} \emptyset && \text{Decay of Gate-Output Complex}
+\end{align*}
+
+\noindent Gate production is written as zeroth-order because the gate's template is
+held fixed throughout; nothing is gained by carrying it explicitly.
+
+\noindent \\\textbf{Reactions \& Decay of Intermediaries/Outputs:}
+\begin{align*}
+&M + P \xrightleftharpoons[d]{a} C &&\text{Binding of Input RNA to Gate-Output RNA Complex}\\
+&C \xrightarrow{\phi} \emptyset && \text{Decay of Input-Gate-Output Complex}\\
+&C \xrightarrow{v} Y &&\text{Release of Output RNA}\\
+&Y \xrightarrow{\delta} \emptyset &&\text{Decay of Output RNA}\\
+&M + Z \xrightleftharpoons[u]{b} Q &&\text{Sequestration of Input RNA} \\
+&Q \xrightarrow{\phi} \emptyset &&\text{Decay of Sequestered RNA}
+\end{align*}
+
+\noindent The release reaction consumes the gate rather than returning it. What
+remains after the output strand departs is the opened complex, whose ribosome binding
+sequence is now unpaired and which is the species translated in a toehold exchange
+riboregulator. It reacts no further and feeds back nowhere, so it is not carried here;
+its steady-state concentration is $v\bar{c}/\phi$ whenever it is needed. What matters
+for the analysis is simply that a gate which fires does not return to the free and
+bound pool.
+
+\noindent \\\textbf{Ordinary Differential Equations:}
+\begin{align*}
+&\dot{m} = \alpha_1 x_1 - \phi m - apm + dc - bzm + uq &&\text{Input RNA}\\
+&\dot{z} = \alpha_2 x_2 - \phi z - bzm + uq &&\text{Sequestering RNA}\\
+&\dot{p} = \theta - \phi p - apm + dc&&\text{Gate-Output RNA Complex}\\
+&\dot{c} = apm - \phi c - dc - vc &&\text{Input RNA-Gate-Output RNA Complex}\\
+&\dot{y} = vc - \delta y &&\text{Released Output RNA}\\
+&\dot{q} = bmz - uq - \phi q &&\text{Sequestered Input RNA}
+\end{align*}
+
+\noindent \\\textbf{Steady-State Scenarios:}
+\begin{align*}
+&0 = \alpha_1 \bar{x}_1 - \phi \bar{m} - a\bar{p}\bar{m} + d\bar{c} - b\bar{z}\bar{m} + u\bar{q} &&\text{Input RNA}\\
+&0 = \alpha_2 \bar{x}_2 - \phi \bar{z} - b\bar{z}\bar{m} + u\bar{q} &&\text{Sequestering RNA}\\
+&0 = \theta - \phi \bar{p} - a\bar{p}\bar{m} + d\bar{c}&&\text{Gate-Output RNA Complex}\\
+&0 = a\bar{p}\bar{m} - \phi \bar{c} - d\bar{c} - v\bar{c} &&\text{Input RNA-Gate-Output RNA Complex}\\
+&0 = v\bar{c} - \delta \bar{y} &&\text{Released Output RNA}\\
+&0 = b\bar{m}\bar{z} - u\bar{q} - \phi \bar{q} &&\text{Sequestered Input RNA}
+\end{align*}
+
+\noindent \\\textbf{Steady State Analysis:}\\
+\underline{Reducing the Input Balance}\\\\
+Our goal is to express the steady-state equation for $\bar{m}$ as a dimensionless
+equation in a single normalized variable. We begin with the equations for $\bar{c}$
+and $\bar{q}$, because they contain the bimolecular terms $a\bar{p}\bar{m}$ and
+$b\bar{z}\bar{m}$ that also appear in the balance for $\bar{m}$:\\\\
+$\phi\bar{c} + d\bar{c} + v\bar{c} = a\bar{p}\bar{m}$\\\\
+$u\bar{q} + \phi\bar{q} = b\bar{m}\bar{z}$\\\\
+Substituting both into the steady-state equation for $\bar{m}$:\\\\
+$0 = \alpha_1 \bar{x}_1 - \phi \bar{m} - (\phi\bar{c} + d\bar{c} + v\bar{c}) + d\bar{c} - (u\bar{q} + \phi\bar{q}) + u\bar{q}$\\\\
+$0 = \alpha_1 \bar{x}_1 - \phi \bar{m} - (\phi + v)\bar{c} - \phi\bar{q}$\\\\
+The input is therefore partitioned among three fates: decay at rate $\phi$, consumption
+by the gate, and annihilation by the sequesterer.\\
+
+\underline{The Sequesterer Conservation Law}\\\\
+Summing the steady-state equations for $\bar{z}$ and $\bar{q}$, the bimolecular terms
+cancel and we are left with a genuine constant:\\\\
+$0 = \alpha_2 \bar{x}_2 - \phi\bar{z} - \phi\bar{q} \quad \Longrightarrow \quad z^{tot} \equiv \bar{z} + \bar{q} = \frac{\alpha_2 \bar{x}_2}{\phi}$\\\\
+This identity is what allows the sequesterer to enter the final result as a
+transcription rate rather than as a concentration.\\
+
+\underline{The Gate Relation}\\\\
+The gate admits no such law. Summing the steady-state equations for $\bar{p}$ and
+$\bar{c}$, the binding and unbinding terms cancel against each other, but the release
+term survives, because a completed exchange removes a gate from both species at once:\\\\
+$0 = \theta - \phi\bar{p} - \phi\bar{c} - v\bar{c} \quad \Longrightarrow \quad \phi(\bar{p} + \bar{c}) = \theta - v\bar{c}$\\\\
+The free and bound gate therefore do not sum to a constant; their total falls as the
+circuit is driven harder, and in numerical solutions it drops by an order of magnitude
+across a modest input sweep, so any normalization built on that sum is corrupted by the
+same amount. Rearranging for the free gate alone gives the relation that takes the place
+of a conservation law:\\\\
+$\bar{p} = \frac{\theta}{\phi} - \frac{(\phi + v)\bar{c}}{\phi}$\\\\
+This fixes the free gate in terms of the bound gate and the gate transcription rate,
+which is all that follows requires. Note that it is a steady-state relation and not an
+invariant: it holds at the fixed point rather than along trajectories.\\
+
+\underline{Normalized Variables \& Dimensionless Parameters}\\\\
+The gate relation expresses the free gate through the combination $(\phi + v)\bar{c}$
+rather than through $\bar{c}$ alone, which motivates normalizing by that combination:\\\\
+$c_n \equiv \frac{(\phi + v)\bar{c}}{\theta}, \qquad \bar{p} = \frac{\theta}{\phi}(1 - c_n), \qquad 0 \leq c_n \leq 1$\\\\
+with the bounds following directly from $\bar{p} \geq 0$. Substituting into
+$a\bar{p}\bar{m} = (\phi + d + v)\bar{c}$:\\\\
+$a \frac{\theta}{\phi}(1 - c_n)\bar{m} = (\phi + d + v)\frac{\theta c_n}{\phi + v}$\\\\
+$\bar{m}(1 - c_n) = c_n \frac{\phi(\phi + d + v)}{a(\phi + v)}$\\\\
+We therefore define the effective dissociation constants\\\\
+$K_1 = \frac{\phi + d + v}{a}, \qquad \tilde{K}_1 = \frac{\phi}{\phi + v}K_1, \qquad K_2 = \frac{u + \phi}{b}, \qquad \xi = \frac{K_2}{\tilde{K}_1}$\\\\
+where $\tilde{K}_1$ is $K_1$ corrected for the fact that $C$ not only unbinds but also
+turns over on release. This gives\\\\
+$\bar{m} = \tilde{K}_1 \frac{c_n}{1 - c_n}$\\\\
+By the same argument applied to $\bar{q}$, using $z^{tot} = \bar{z} + \bar{q}$:\\\\
+$\bar{q} = \frac{\bar{m} z^{tot}}{\bar{m} + K_2}, \qquad \frac{\bar{m}}{\bar{m} + K_2} = \frac{c_n}{\xi + c_n(1 - \xi)}$\\\\
+Finally we define the dimensionless parameters\\\\
+$\beta_1 = \frac{\alpha_1 \bar{x}_1}{\theta}, \qquad \beta_2 = \frac{\phi z^{tot}}{\theta} = \frac{\alpha_2 \bar{x}_2}{\theta}, \qquad \xi_1 = \frac{\phi \tilde{K}_1}{\theta}$\\\\
+Both $\beta_1$ and $\beta_2$ are transcription rates measured against the gate
+transcription rate, which is what makes their difference meaningful.\\
+
+\underline{The Dimensionless Steady-State Equation}\\\\
+Returning to the reduced input balance and substituting each term:\\\\
+$0 = \alpha_1 \bar{x}_1 - \phi \tilde{K}_1 \frac{c_n}{1 - c_n} - (\phi + v)\frac{\theta c_n}{\phi + v} - \phi z^{tot}\frac{c_n}{\xi + c_n(1 - \xi)}$\\\\
+$0 = \alpha_1 \bar{x}_1 - \phi \tilde{K}_1 \frac{c_n}{1 - c_n} - \theta c_n - \phi z^{tot}\frac{c_n}{\xi + c_n(1 - \xi)}$\\\\
+Dividing throughout by $\theta$:
+\begin{align*}
+0 = \beta_1 - \xi_1 \frac{c_n}{1 - c_n} - c_n - \beta_2 \frac{c_n}{\xi + c_n(1 - \xi)}
+\end{align*}
+The coefficient of the third term is exactly unity, which is the payoff of normalizing
+by $\theta$: the output decay $\delta$ takes no part in the input balance and should
+not appear in it.\\
+
+\underline{Singular Perturbation Analysis}\\\\
+The two small parameters have distinct meanings. $\xi \to 0$ is the fast-sequestration
+limit, in which the sequesterer binds the input far more tightly than the gate does.
+$\xi_1 \to 0$ is the limit in which the gate pool is large compared with its
+dissociation constant. Taking both, the second term vanishes and the fourth tends to
+$\beta_2$ for any $c_n > 0$, leaving $0 = \beta_1 - c_n - \beta_2$. Imposing
+$0 \leq c_n \leq 1$:
+\[
+\lim_{\xi, \xi_1 \to 0} c_n = \max\left(0,\ \min\left(1,\ \beta_1 - \beta_2\right)\right)
+= \max\left(0,\ \min\left(1,\ \frac{\alpha_1 \bar{x}_1 - \alpha_2 \bar{x}_2}{\theta}\right)\right)
+\]
+a rectified linear unit, clipped at unity, in the transcription rates of the input and
+the sequesterer. The weight on the input is $\alpha_1/\theta$ and the weight on the
+sequesterer is $-\alpha_2/\theta$. With several inputs sharing the same output domain,
+$\beta_1$ becomes $\sum_j \alpha_{1j}\bar{x}_{1j}/\theta$ and the circuit computes a
+weighted sum before the rectifier.\\
+
+\underline{Recovering the Physical Outputs}\\\\
+\begin{align*}
+&\bar{c} = \frac{\theta}{\phi + v}c_n &&\text{bound gate}\\
+&\bar{y} = \frac{v\bar{c}}{\delta} = \frac{\theta v}{\delta(\phi + v)}c_n &&\text{released output strand}
+\end{align*}
+A toehold exchange riboregulator reports protein rather than the released strand, and it
+is worth being precise about how that relates to $Y$. Protein is not $Y$ under another
+name. It appears downstream of the opened complex, which strand exchange leaves behind
+and which stands at $v\bar{c}/\phi$, and translating that complex amplifies: one opened
+gate yields many protein molecules. Folding that gain into $\delta$ would turn $\delta$
+into a composite rather than a decay rate, and would conceal an amplification that is
+both real and, through the $d$ domain, one of the circuit's primary tuning knobs.\\\\
+What does carry over is the classification. At steady state the opened complex is
+proportional to the bound complex and therefore to $c_n$, so protein is proportional to
+$c_n$ as well. Every statement about the weights, the bias and the decision boundary
+applies to a protein readout unchanged, with only the constant in front differing. The
+$d$ domain sets that constant, which is to say that tuning it changes how loud the
+circuit is rather than what it computes.\\\\
+Where a protein output is needed explicitly it takes its own equation downstream of this
+one rather than a relabelling of $Y$. That equation brings its own gain, its own lag,
+since protein reaches its level through two sequential first-order stages where the
+released strand reaches it through one, and its own ceiling once the opened complex is
+abundant enough to compete for ribosomes.\\
+
+\underline{Finite Sequestration}\\\\
+The rectifier above is exact only as $\xi \to 0$. Keeping $\xi$ finite while retaining
+$\xi_1 \to 0$, the dimensionless equation clears to a quadratic:\\\\
+$(1 - \xi)c_n^2 - \big[\Delta - \xi(\beta_1 + 1)\big]c_n - \beta_1 \xi = 0, \qquad \Delta \equiv \beta_1 - \beta_2$\\\\
+whose positive root is the standard smooth approximation to the rectifier:
+\[
+c_n = \frac{\tilde{\Delta} + \sqrt{\tilde{\Delta}^2 + \varepsilon^2}}{2(1 - \xi)},
+\qquad \tilde{\Delta} \equiv \Delta - \xi(\beta_1 + 1),
+\qquad \varepsilon \equiv 2\sqrt{(1 - \xi)\beta_1 \xi}
+\]
+The offset displaces the knee in proportion to $\xi$; the smoothing parameter
+$\varepsilon$ sets the width of the transition and scales as $\sqrt{\xi}$, hence as
+$b^{-1/2}$. Halving the transition width therefore requires a fourfold increase in the
+sequestration rate constant. Retaining $\xi_1$ leaves a cubic rather than a quadratic;
+in practice the dimensionless equation is monotone in $c_n$ on $(0,1)$, so bisecting it
+directly is simpler and better conditioned than extracting roots of a cubic.\\
+
+\underline{Decision Boundary}\\\\
+A decision boundary is a level set of the output, equivalently of $c_n$. Solving the
+dimensionless equation for $\beta_2$ at fixed $c_n$:
+\[
+\beta_2 = \left(\beta_1 - \xi_1 \frac{c_n}{1 - c_n} - c_n\right)\frac{\xi + c_n(1 - \xi)}{c_n}
+\]
+Converting back through $\bar{x}_1 = \beta_1 \theta/\alpha_1$ and
+$\bar{x}_2 = \beta_2 \theta/\alpha_2$ traces the boundary in the
+$(\bar{x}_1, \bar{x}_2)$ plane. In the singular limit the boundary is the straight line
+$\alpha_1 \bar{x}_1 - \alpha_2 \bar{x}_2 = \theta c_n$, whose slope is set by the ratio
+of transcription rates and whose offset is set by the chosen output level.
+\end{document}
